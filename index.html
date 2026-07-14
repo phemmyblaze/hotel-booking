@@ -1,0 +1,352 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <link rel="icon" type="image/png" sizes="32x32" href="./assets/images/favicon-32x32.png">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz@0,9..144;1,9..144&family=DM+Sans:wght@400;500;600&family=DM+Mono:wght@400;500&display=swap"
+    rel="stylesheet">
+
+  <link rel="stylesheet" href="./style.css">
+  <script src="./script.js" defer></script>
+
+  <title>Frontend Mentor | Hotel booking confirmation page</title>
+</head>
+<body>
+  <header class="mobile-header">
+    <a href="#" class="brand" aria-label="Maison Soleil home">
+      <svg class="brand__sun" viewBox="0 0 50 50" aria-hidden="true" focusable="false">
+        <circle cx="25" cy="25" r="8"></circle>
+        <line x1="25" y1="3" x2="25" y2="11"></line>
+        <line x1="25" y1="39" x2="25" y2="47"></line>
+        <line x1="3" y1="25" x2="11" y2="25"></line>
+        <line x1="39" y1="25" x2="47" y2="25"></line>
+        <line x1="9" y1="9" x2="15" y2="15"></line>
+        <line x1="35" y1="35" x2="41" y2="41"></line>
+        <line x1="41" y1="9" x2="35" y2="15"></line>
+        <line x1="15" y1="35" x2="9" y2="41"></line>
+      </svg>
+
+      <span>
+        <strong>Maison</strong>
+        <b>Soleil</b>
+      </span>
+    </a>
+
+    <button class="menu-open" type="button" aria-label="Open menu" aria-expanded="false">
+      <span></span>
+      <span></span>
+      <span></span>
+    </button>
+  </header>
+
+  <div class="layout">
+    <aside class="sidebar" aria-label="Main menu">
+      <div class="sidebar__top">
+        <div class="sidebar__header">
+          <a href="#" class="brand" aria-label="Maison Soleil home">
+            <svg class="brand__sun" viewBox="0 0 50 50" aria-hidden="true" focusable="false">
+              <circle cx="25" cy="25" r="8"></circle>
+              <line x1="25" y1="3" x2="25" y2="11"></line>
+              <line x1="25" y1="39" x2="25" y2="47"></line>
+              <line x1="3" y1="25" x2="11" y2="25"></line>
+              <line x1="39" y1="25" x2="47" y2="25"></line>
+              <line x1="9" y1="9" x2="15" y2="15"></line>
+              <line x1="35" y1="35" x2="41" y2="41"></line>
+              <line x1="41" y1="9" x2="35" y2="15"></line>
+              <line x1="15" y1="35" x2="9" y2="41"></line>
+            </svg>
+
+            <span>
+              <strong>Maison</strong>
+              <b>Soleil</b>
+            </span>
+          </a>
+
+          <button class="menu-close" type="button" aria-label="Close menu">
+            <span></span>
+            <span></span>
+          </button>
+        </div>
+
+        <nav class="main-nav" aria-label="Booking sections">
+          <a href="#" class="main-nav__link active">
+            <svg class="nav-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+              <path d="M4 11h16v8H4z"></path>
+              <path d="M7 11V7h10v4"></path>
+              <path d="M4 15h16"></path>
+            </svg>
+            <span>Your stay</span>
+            <strong>1</strong>
+          </a>
+
+          <a href="#" class="main-nav__link">
+            <svg class="nav-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+              <path d="M4 11.5 12 5l8 6.5"></path>
+              <path d="M6.5 10.5V19h11v-8.5"></path>
+              <path d="M10 19v-5h4v5"></path>
+            </svg>
+            <span>The house</span>
+          </a>
+
+          <a href="#" class="main-nav__link">
+            <svg class="nav-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+              <path d="M12 21s6-5.4 6-11a6 6 0 0 0-12 0c0 5.6 6 11 6 11Z"></path>
+              <circle cx="12" cy="10" r="2.2"></circle>
+            </svg>
+            <span>Around town</span>
+          </a>
+
+          <a href="#" class="main-nav__link">
+            <svg class="nav-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+              <path d="M5 12h14"></path>
+              <path d="M6 12c.3 4 2.7 6 6 6s5.7-2 6-6"></path>
+              <path d="M8 8c0-1 1-1.3 1-2.3S8.4 4.3 8.4 3.5"></path>
+              <path d="M12 8c0-1 1-1.3 1-2.3s-.6-1.4-.6-2.2"></path>
+              <path d="M16 8c0-1 1-1.3 1-2.3s-.6-1.4-.6-2.2"></path>
+            </svg>
+            <span>Breakfast</span>
+          </a>
+
+          <a href="#" class="main-nav__link">
+            <svg class="nav-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+              <rect x="4" y="6" width="16" height="12" rx="2"></rect>
+              <path d="m5 8 7 5 7-5"></path>
+            </svg>
+            <span>Messages</span>
+          </a>
+        </nav>
+      </div>
+
+      <div class="sidebar__bottom">
+        <article class="weather-card">
+          <div>
+            <p>Today in Cassis</p>
+            <h2>27°</h2>
+            <span>Sunny · light breeze</span>
+          </div>
+          <div class="weather-card__sun" aria-hidden="true"></div>
+        </article>
+
+        <div class="sidebar__meta">
+          <p>EST. 1987</p>
+          <p>MAISON SOLEIL · 12 RUE DES OLIVIERS · CASSIS</p>
+          <p>© 2026 MAISON SOLEIL</p>
+        </div>
+      </div>
+    </aside>
+
+    <main class="content">
+      <section class="hero-section" aria-labelledby="page-title">
+        <div class="hero-section__top">
+          <div>
+            <p class="page-kicker">Booking · Confirmed</p>
+            <h1 id="page-title">Bienvenue, <em>Lucia.</em></h1>
+          </div>
+
+          <div class="actions">
+            <button class="btn btn--light" type="button" data-action="print">Print receipt</button>
+            <button class="btn btn--dark" type="button" data-action="calendar">Add to calendar</button>
+          </div>
+        </div>
+
+        <div class="cards-stage" aria-label="Booking cards">
+          <div class="center-sun" aria-hidden="true">
+            <svg viewBox="0 0 120 120" focusable="false">
+              <circle cx="60" cy="60" r="25"></circle>
+              <line x1="60" y1="4" x2="60" y2="22"></line>
+              <line x1="60" y1="98" x2="60" y2="116"></line>
+              <line x1="4" y1="60" x2="22" y2="60"></line>
+              <line x1="98" y1="60" x2="116" y2="60"></line>
+              <line x1="20" y1="20" x2="33" y2="33"></line>
+              <line x1="87" y1="87" x2="100" y2="100"></line>
+              <line x1="100" y1="20" x2="87" y2="33"></line>
+              <line x1="33" y1="87" x2="20" y2="100"></line>
+            </svg>
+          </div>
+
+          <article class="stay-card receipt-card">
+            <header class="receipt-card__header">
+              <div>
+                <p class="eyebrow">Receipt</p>
+                <h2>Your stay</h2>
+              </div>
+
+              <div class="receipt-card__number">
+                <p>No MS-2026</p>
+                <p>0421-AH</p>
+              </div>
+            </header>
+
+            <div class="dash-line"></div>
+
+            <div class="date-grid">
+              <div>
+                <p class="eyebrow">Check In</p>
+                <h3>25 Apr</h3>
+                <p>Saturday · 15:00</p>
+              </div>
+
+              <div>
+                <p class="eyebrow">Check Out</p>
+                <h3>29 Apr</h3>
+                <p>Wednesday · 11:00</p>
+              </div>
+            </div>
+
+            <div class="dash-line"></div>
+
+            <div class="cost-list">
+              <div>
+                <p>Room · La Garrigue × 4 nights</p>
+                <p>€ 620.00</p>
+              </div>
+              <div>
+                <p>Breakfast × 2 guests</p>
+                <p>€ 96.00</p>
+              </div>
+              <div>
+                <p>Tourist tax</p>
+                <p>€ 14.40</p>
+              </div>
+            </div>
+
+            <div class="solid-line"></div>
+
+            <div class="total-row">
+              <p class="eyebrow">Total Paid</p>
+              <h3>€ 730.40</h3>
+            </div>
+
+            <footer class="receipt-card__footer">
+              <p class="eyebrow">Paid · Wise · GBP</p>
+              <div class="barcode" aria-hidden="true"></div>
+            </footer>
+          </article>
+
+          <article class="stay-card welcome-card">
+            <div class="welcome-card__top">
+              <p class="eyebrow">Welcome Card</p>
+
+              <svg class="mini-sun" viewBox="0 0 50 50" aria-hidden="true" focusable="false">
+                <circle cx="25" cy="25" r="8"></circle>
+                <line x1="25" y1="3" x2="25" y2="11"></line>
+                <line x1="25" y1="39" x2="25" y2="47"></line>
+                <line x1="3" y1="25" x2="11" y2="25"></line>
+                <line x1="39" y1="25" x2="47" y2="25"></line>
+                <line x1="9" y1="9" x2="15" y2="15"></line>
+                <line x1="35" y1="35" x2="41" y2="41"></line>
+                <line x1="41" y1="9" x2="35" y2="15"></line>
+                <line x1="15" y1="35" x2="9" y2="41"></line>
+              </svg>
+            </div>
+
+            <div class="dash-line dash-line--light"></div>
+
+            <p class="welcome-card__note">A note from your host,</p>
+            <h2>Margaux.</h2>
+            <p class="welcome-card__message">
+              We're so glad you're coming. The shutters will be open,
+              the lemonade cold, and the cat — Poivre — pretending not
+              to notice you.
+            </p>
+
+            <div class="room">
+              <p class="eyebrow">Room</p>
+              <p>La Garrigue</p>
+            </div>
+          </article>
+
+          <div class="hover-hint" aria-hidden="true">
+            <span>✦</span>
+            <p>Hover to fan</p>
+            <span>✦</span>
+          </div>
+        </div>
+      </section>
+
+      <section class="info-grid" aria-label="Stay information">
+        <article class="info-card">
+          <header>
+            <div class="info-icon info-icon--arrival" aria-hidden="true">
+              <svg viewBox="0 0 24 24" focusable="false">
+                <circle cx="8" cy="8" r="3"></circle>
+                <path d="m10.2 10.2 7.8 7.8"></path>
+                <path d="m15.5 15.5 2.5-2.5"></path>
+                <path d="m17.5 17.5 2-2"></path>
+              </svg>
+            </div>
+            <p class="eyebrow">Arrival</p>
+            <strong>01</strong>
+          </header>
+
+          <h2>Check-in from 15:00</h2>
+          <p class="muted">Sat, 25 April</p>
+          <p>
+            Ring the brass bell by the blue door. If we’re at the market,
+            the key is in the terracotta pot by the olive tree.
+          </p>
+        </article>
+
+        <article class="info-card">
+          <header>
+            <div class="info-icon info-icon--wifi" aria-hidden="true">
+              <svg viewBox="0 0 24 24" focusable="false">
+                <path d="M4.5 9.5a11 11 0 0 1 15 0"></path>
+                <path d="M7.5 12.5a6.8 6.8 0 0 1 9 0"></path>
+                <path d="M10.3 15.3a2.5 2.5 0 0 1 3.4 0"></path>
+                <circle cx="12" cy="18" r="1"></circle>
+              </svg>
+            </div>
+            <p class="eyebrow">Wifi</p>
+            <strong>02</strong>
+          </header>
+
+          <h2>Le Soleil · Guest</h2>
+          <p class="muted">Password below</p>
+
+          <div class="wifi-table">
+            <div>
+              <span>Network</span>
+              <strong>Le Soleil · Guest</strong>
+            </div>
+
+            <div>
+              <span>Password</span>
+              <strong>soleil-2026</strong>
+              <button class="copy-password" type="button" data-copy="soleil-2026" aria-label="Copy Wi-Fi password">Copy</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="info-card">
+          <header>
+            <div class="info-icon info-icon--breakfast" aria-hidden="true">
+              <svg viewBox="0 0 24 24" focusable="false">
+                <path d="M4 16h16"></path>
+                <path d="M6 16a6 6 0 0 1 12 0"></path>
+                <path d="M12 8V6"></path>
+                <path d="M8 19h8"></path>
+              </svg>
+            </div>
+            <p class="eyebrow">Breakfast</p>
+            <strong>03</strong>
+          </header>
+
+          <h2>Served 8 – 10:30</h2>
+          <p class="muted">On the terrace</p>
+          <p>
+            Fresh figs, Marseille honey, pain au levain, and espresso.
+            Gluten-free option? Leave a note the night before.
+          </p>
+        </article>
+      </section>
+    </main>
+  </div>
+</body>
+</html>
